@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MADMAX – SaaS Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f6f5fb;
+      color: #2e2a40;
+      min-height: 100vh;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 50px;
+      background: #2b193d;
+      color: white;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .menu a {
+      margin-left: 22px;
+      text-decoration: none;
+      color: #e9d5ff;
+      font-size: 14px;
+    }
+
+    .menu a:hover {
+      color: #c084fc;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      background: linear-gradient(120deg, #ede9fe, #ffffff);
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 620px;
+      animation: fadeUp 1s;
+    }
+
+    .hero-content h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero-content p {
+      font-size: 16px;
+      color: #4c1d95;
+      margin-bottom: 22px;
+    }
+
+    .hero-content button {
+      padding: 12px 34px;
+      background: #7c3aed;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero-content button:hover {
+      background: #6d28d9;
+      transform: translateY(-2px);
+    }
+
+    .features {
+      padding: 45px 30px 70px;
+      background: #faf9ff;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    .feature-grid {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 22px;
+      width: 230px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    }
+
+    .feature-card h3 {
+      font-size: 16px;
+      color: #7c3aed;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #5b21b6;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: #2b193d;
+      color: #e9d5ff;
+      text-align: center;
+      padding: 12px;
+      font-size: 13px;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <div class="logo">MADMAX</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">Product</a>
+      <a href="#">Solutions</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Run Your Business Smarter with MADMAX</h1>
+      <p>
+        MADMAX is a modern SaaS platform that helps teams automate workflows,
+        collaborate efficiently, and track performance with ease.
+      </p>
+      <button>Get Started</button>
+    </div>
+  </div>
+
+  <div class="features">
+    <h2>Core Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Workflow Automation</h3>
+        <p>Simplify daily operations using smart automation.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Team Collaboration</h3>
+        <p>Work together seamlessly using shared tools.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Performance Tracking</h3>
+        <p>Track progress and improve productivity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    © 2025 MADMAX SaaS Platform. All rights reserved.
+  </div>
+
+</body>
+</html>
